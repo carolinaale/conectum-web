@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Política de Privacidad — CONECTUM</title>
+<meta name="description" content="Política de privacidad y tratamiento de datos personales de Conectum S.A." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='50%25' y1='0%25' x2='50%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%235B7FFF'/%3E%3Cstop offset='50%25' stop-color='%2300E5FF'/%3E%3Cstop offset='100%25' stop-color='%237BFFD4'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg stroke='url(%23g)' stroke-width='4' fill='none' stroke-linecap='round'%3E%3Cline x1='60' y1='10' x2='32' y2='38'/%3E%3Cline x1='60' y1='10' x2='88' y2='38'/%3E%3Cline x1='32' y1='38' x2='60' y2='60'/%3E%3Cline x1='88' y1='38' x2='60' y2='60'/%3E%3Cline x1='60' y1='60' x2='32' y2='82'/%3E%3Cline x1='60' y1='60' x2='88' y2='82'/%3E%3Cline x1='32' y1='82' x2='60' y2='110'/%3E%3Cline x1='88' y1='82' x2='60' y2='110'/%3E%3Cline x1='60' y1='10' x2='60' y2='60'/%3E%3Cline x1='60' y1='60' x2='60' y2='110'/%3E%3C/g%3E%3Cg fill='url(%23g)'%3E%3Ccircle cx='60' cy='10' r='9'/%3E%3Ccircle cx='32' cy='38' r='9'/%3E%3Ccircle cx='88' cy='38' r='9'/%3E%3Ccircle cx='60' cy='60' r='12'/%3E%3Ccircle cx='32' cy='82' r='9'/%3E%3Ccircle cx='88' cy='82' r='9'/%3E%3Ccircle cx='60' cy='110' r='9'/%3E%3C/g%3E%3C/svg%3E" />
+<style>
+  :root {
+    --bg: #05060F;
+    --surface: #0C0E1C;
+    --text: #E8EAFF;
+    --text-muted: #8B8FB8;
+    --text-dim: #5A5E80;
+    --primary: #5B7FFF;
+    --accent: #00E5FF;
+    --accent-2: #7BFFD4;
+    --border: rgba(255, 255, 255, 0.08);
+    --gradient: linear-gradient(135deg, #5B7FFF 0%, #00E5FF 60%, #7BFFD4 100%);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 16px; line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: var(--primary); color: var(--bg); }
+  a { color: var(--accent); text-decoration: none; transition: color 0.2s; }
+  a:hover { color: var(--accent-2); }
+
+  .nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(5, 6, 15, 0.85);
+    backdrop-filter: blur(20px) saturate(1.4);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 48px;
+    display: flex; justify-content: space-between; align-items: center;
+  }
+  .logo {
+    display: flex; align-items: center; gap: 14px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 600; font-size: 18px;
+    letter-spacing: 0.08em; color: var(--text);
+  }
+  .logo svg { width: 30px; height: 34px; }
+  .nav-back {
+    font-family: 'Inter'; font-size: 14px; font-weight: 500;
+    color: var(--text-muted); display: inline-flex; align-items: center; gap: 8px;
+  }
+  .nav-back:hover { color: var(--text); }
+
+  .container {
+    max-width: 820px; margin: 0 auto;
+    padding: 80px 48px 120px;
+  }
+
+  .hero-head {
+    margin-bottom: 56px; padding-bottom: 40px;
+    border-bottom: 1px solid var(--border);
+  }
+  .overline {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 12px; letter-spacing: 0.2em;
+    color: var(--accent); text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+  h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(36px, 5vw, 56px);
+    line-height: 1.05; letter-spacing: -0.03em;
+    font-weight: 600; margin-bottom: 16px;
+  }
+  .updated {
+    color: var(--text-dim); font-size: 14px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+
+  h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 26px; font-weight: 600;
+    letter-spacing: -0.02em;
+    margin: 56px 0 16px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; margin-top: 0; }
+  h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px; font-weight: 500;
+    margin: 32px 0 12px;
+    color: var(--text);
+  }
+  p { color: var(--text-muted); margin-bottom: 16px; }
+  strong { color: var(--text); font-weight: 600; }
+  ul, ol { color: var(--text-muted); padding-left: 24px; margin-bottom: 16px; }
+  li { margin-bottom: 8px; }
+  .box {
+    background: var(--surface); border: 1px solid var(--border);
+    border-radius: 16px; padding: 24px 28px;
+    margin: 24px 0; font-size: 15px;
+  }
+  .box strong { display: block; margin-bottom: 6px; color: var(--accent); font-family: 'JetBrains Mono', monospace; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; }
+  table {
+    width: 100%; border-collapse: collapse;
+    margin: 20px 0; font-size: 14px;
+  }
+  th, td {
+    padding: 12px 16px; text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 0.15em;
+    color: var(--accent); text-transform: uppercase;
+    font-weight: 500;
+  }
+  td { color: var(--text-muted); }
+  td strong { color: var(--text); }
+
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 40px 48px;
+    text-align: center;
+    color: var(--text-dim); font-size: 12px;
+    font-family: 'JetBrains Mono', monospace;
+  }
+  footer a { color: var(--text-dim); }
+  footer a:hover { color: var(--accent); }
+
+  @media (max-width: 720px) {
+    .nav { padding: 14px 20px; }
+    .container { padding: 56px 20px 80px; }
+    .nav-back span { display: none; }
+    h2 { font-size: 22px; }
+    h3 { font-size: 16px; }
+    footer { padding: 32px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="logo">
+    <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gradHeader" x1="50%" y1="0%" x2="50%" y2="100%">
+          <stop offset="0%" stop-color="#5B7FFF"/>
+          <stop offset="50%" stop-color="#00E5FF"/>
+          <stop offset="100%" stop-color="#7BFFD4"/>
+        </linearGradient>
+      </defs>
+      <g stroke="url(#gradHeader)" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.9">
+        <line x1="60" y1="10" x2="32" y2="38"/><line x1="60" y1="10" x2="88" y2="38"/>
+        <line x1="32" y1="38" x2="60" y2="60"/><line x1="88" y1="38" x2="60" y2="60"/>
+        <line x1="60" y1="60" x2="32" y2="82"/><line x1="60" y1="60" x2="88" y2="82"/>
+        <line x1="32" y1="82" x2="60" y2="110"/><line x1="88" y1="82" x2="60" y2="110"/>
+        <line x1="60" y1="10" x2="60" y2="60"/><line x1="60" y1="60" x2="60" y2="110"/>
+      </g>
+      <g fill="url(#gradHeader)">
+        <circle cx="60" cy="10" r="7"/><circle cx="32" cy="38" r="7"/><circle cx="88" cy="38" r="7"/>
+        <circle cx="60" cy="60" r="10"/>
+        <circle cx="32" cy="82" r="7"/><circle cx="88" cy="82" r="7"/><circle cx="60" cy="110" r="7"/>
+      </g>
+    </svg>
+    <span>CONECTUM</span>
+  </a>
+  <a href="index.html" class="nav-back">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+    <span>Volver al inicio</span>
+  </a>
+</nav>
+
+<main class="container">
+  <div class="hero-head">
+    <div class="overline">Legal</div>
+    <h1>Política de Privacidad</h1>
+    <div class="updated">Última actualización: 24 de abril de 2026</div>
+  </div>
+
+  <div class="box">
+    <strong>Resumen</strong>
+    CONECTUM respeta tu privacidad. Solo recolectamos los datos necesarios para operar el sitio, responder consultas y mejorar nuestros servicios. No vendemos información. Podés ejercer tus derechos en cualquier momento escribiéndonos a <a href="mailto:adm@conectumhub.com">adm@conectumhub.com</a>.
+  </div>
+
+  <h2>1. Responsable del tratamiento</h2>
+  <p>
+    <strong>Conectum S.A.</strong> (en adelante, "CONECTUM", "nosotros"), con domicilio legal en
+    <strong>Camila O'Gorman 425, Ciudad Autónoma de Buenos Aires, Argentina</strong>, es responsable
+    del tratamiento de los datos personales recolectados a través del sitio web
+    <strong>conectumhub.com</strong>.
+  </p>
+  <p>
+    Para cualquier cuestión relativa a esta política podés contactarnos a: <a href="mailto:adm@conectumhub.com">adm@conectumhub.com</a>.
+  </p>
+
+  <h2>2. Datos que recolectamos</h2>
+  <p>Recolectamos únicamente los datos necesarios para las finalidades descriptas más abajo. Específicamente:</p>
+  <table>
+    <thead>
+      <tr><th>Tipo de dato</th><th>Cuándo se recolecta</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Datos de contacto</strong><br>(nombre, email, teléfono, empresa)</td><td>Cuando nos escribís por formulario, WhatsApp o email</td></tr>
+      <tr><td><strong>Datos de navegación</strong><br>(IP, dispositivo, navegador, páginas visitadas)</td><td>Automáticamente al visitar el sitio</td></tr>
+      <tr><td><strong>Cookies y tecnologías similares</strong></td><td>Según tus preferencias (ver sección 6)</td></tr>
+      <tr><td><strong>Datos de marketing</strong><br>(origen de la visita, campaña, UTM)</td><td>Si llegaste desde una campaña publicitaria</td></tr>
+    </tbody>
+  </table>
+
+  <h2>3. Finalidades del tratamiento</h2>
+  <p>Usamos tus datos exclusivamente para:</p>
+  <ul>
+    <li><strong>Responder tus consultas</strong> y enviarte propuestas comerciales.</li>
+    <li><strong>Prestar nuestros servicios</strong> de software, automatización, CRM e IA.</li>
+    <li><strong>Mejorar el sitio</strong>, analizar estadísticas de uso y detectar problemas técnicos.</li>
+    <li><strong>Hacer marketing</strong> a través de campañas en Meta (Facebook/Instagram), Google y LinkedIn, incluyendo remarketing a visitantes del sitio.</li>
+    <li><strong>Cumplir obligaciones legales</strong> y regulatorias.</li>
+  </ul>
+
+  <h2>4. Base legal</h2>
+  <p>El tratamiento se realiza bajo una de las siguientes bases:</p>
+  <ul>
+    <li><strong>Consentimiento</strong> del titular, cuando lo solicitamos expresamente (formularios, aceptación de cookies).</li>
+    <li><strong>Ejecución de un contrato</strong> o medidas precontractuales a pedido del titular.</li>
+    <li><strong>Interés legítimo</strong> de CONECTUM en operar el sitio, prevenir fraude y mejorar sus servicios, siempre respetando los derechos del titular.</li>
+    <li><strong>Cumplimiento de una obligación legal</strong>.</li>
+  </ul>
+
+  <h2>5. Destinatarios de los datos</h2>
+  <p>Podemos compartir datos con los siguientes terceros, únicamente en la medida necesaria para cumplir las finalidades descriptas:</p>
+  <ul>
+    <li><strong>Meta Platforms, Inc.</strong> — a través del Meta Pixel, para medir y optimizar campañas publicitarias en Facebook e Instagram.</li>
+    <li><strong>Google LLC</strong> — Google Analytics, Google Ads y Google Tag Manager, para análisis estadístico y publicidad.</li>
+    <li><strong>Proveedores de hosting y email</strong> (Vercel, Titan, Google Workspace) que alojan y procesan los datos por cuenta de CONECTUM.</li>
+    <li><strong>Autoridades públicas</strong>, cuando exista un requerimiento legal.</li>
+  </ul>
+  <p>No vendemos, alquilamos ni cedemos tus datos a terceros con fines comerciales ajenos a CONECTUM.</p>
+
+  <h2>6. Cookies y tecnologías similares</h2>
+  <p>Usamos cookies y tecnologías similares para operar el sitio y entender cómo se utiliza. Podés configurar tus preferencias en el banner de cookies o desde la configuración de tu navegador.</p>
+  <h3>Tipos de cookies que usamos</h3>
+  <table>
+    <thead>
+      <tr><th>Categoría</th><th>Finalidad</th><th>¿Requiere consentimiento?</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>Esenciales</strong></td><td>Hacer funcionar el sitio y recordar tus preferencias</td><td>No</td></tr>
+      <tr><td><strong>Analíticas</strong><br>(Google Analytics)</td><td>Medir tráfico y comportamiento agregado</td><td>Sí</td></tr>
+      <tr><td><strong>Marketing / Publicidad</strong><br>(Meta Pixel, Google Ads)</td><td>Mostrar anuncios relevantes y medir su rendimiento</td><td>Sí</td></tr>
+    </tbody>
+  </table>
+  <p>Las cookies de marketing y analíticas <strong>solo se activan si el usuario otorga su consentimiento</strong> a través del banner de cookies.</p>
+
+  <h2>7. Meta Pixel (Facebook/Instagram)</h2>
+  <p>
+    Utilizamos el <strong>Meta Pixel</strong>, una tecnología provista por Meta Platforms, Inc., que recopila información sobre la interacción del usuario con el sitio (páginas visitadas, eventos de contacto, conversiones). Esta información es enviada a Meta, que puede combinarla con datos que ya posee sobre el usuario si éste tiene cuenta en Facebook o Instagram.
+  </p>
+  <p>
+    El Pixel se utiliza para: <strong>(a)</strong> medir la efectividad de nuestras campañas publicitarias; <strong>(b)</strong> crear audiencias personalizadas y similares para mostrar anuncios relevantes; <strong>(c)</strong> optimizar la entrega de anuncios en base a conversiones.
+  </p>
+  <p>
+    Podés gestionar las preferencias de publicidad en Meta desde <a href="https://www.facebook.com/settings?tab=ads" target="_blank" rel="noopener">facebook.com/settings?tab=ads</a>. Más información sobre cómo Meta utiliza los datos en <a href="https://www.facebook.com/privacy/policy" target="_blank" rel="noopener">facebook.com/privacy/policy</a>.
+  </p>
+
+  <h2>8. Transferencias internacionales</h2>
+  <p>
+    Algunos de nuestros proveedores (Meta, Google, Vercel) procesan datos fuera de Argentina, incluyendo Estados Unidos y la Unión Europea. Estas transferencias se realizan bajo cláusulas contractuales tipo o estándares equivalentes que garantizan un nivel adecuado de protección.
+  </p>
+
+  <h2>9. Período de conservación</h2>
+  <p>Conservamos los datos por el tiempo estrictamente necesario para cumplir las finalidades descriptas:</p>
+  <ul>
+    <li><strong>Datos de consulta / contacto:</strong> hasta 3 años luego del último contacto.</li>
+    <li><strong>Datos contractuales:</strong> durante la vigencia del contrato y los plazos legales posteriores.</li>
+    <li><strong>Datos de navegación y cookies:</strong> según la categoría (desde horas hasta 24 meses).</li>
+    <li><strong>Datos para fines legales o fiscales:</strong> por el plazo mínimo exigido por la normativa aplicable.</li>
+  </ul>
+
+  <h2>10. Derechos del titular</h2>
+  <p>Conforme a la Ley 25.326 de Protección de Datos Personales de Argentina, y normativa aplicable, tenés derecho a:</p>
+  <ul>
+    <li><strong>Acceder</strong> a tus datos personales que tengamos registrados.</li>
+    <li><strong>Rectificar</strong> datos inexactos o incompletos.</li>
+    <li><strong>Suprimir</strong> tus datos cuando corresponda.</li>
+    <li><strong>Oponerte</strong> al tratamiento para fines de marketing directo.</li>
+    <li><strong>Retirar tu consentimiento</strong> en cualquier momento, sin que esto afecte el tratamiento previo.</li>
+  </ul>
+  <p>Para ejercer estos derechos, escribinos a <a href="mailto:adm@conectumhub.com">adm@conectumhub.com</a>. Responderemos en un plazo máximo de 10 días corridos.</p>
+  <div class="box">
+    <strong>AAIP</strong>
+    La Agencia de Acceso a la Información Pública (AAIP), órgano de control de la Ley 25.326, tiene la atribución de atender denuncias y reclamos vinculados al incumplimiento de las normas de protección de datos personales. Podés contactarla en <a href="https://www.argentina.gob.ar/aaip" target="_blank" rel="noopener">argentina.gob.ar/aaip</a>.
+  </div>
+
+  <h2>11. Seguridad de los datos</h2>
+  <p>
+    Aplicamos medidas técnicas y organizativas razonables para proteger los datos personales contra el acceso no autorizado, alteración, divulgación o destrucción. Los datos se transmiten mediante conexiones cifradas (HTTPS/SSL) y se alojan en servidores con controles de seguridad estándar de la industria.
+  </p>
+
+  <h2>12. Menores de edad</h2>
+  <p>El sitio no está dirigido a menores de 16 años. No recolectamos conscientemente datos de menores. Si tomamos conocimiento de haberlo hecho, eliminaremos la información.</p>
+
+  <h2>13. Cambios en esta política</h2>
+  <p>Podemos actualizar esta Política de Privacidad. La versión vigente siempre está publicada en esta URL, con la fecha de última actualización. Te recomendamos revisarla periódicamente.</p>
+
+  <h2>14. Contacto</h2>
+  <div class="box">
+    <strong>Responsable del tratamiento de datos</strong>
+    Conectum S.A.<br>
+    Camila O'Gorman 425, Ciudad Autónoma de Buenos Aires, Argentina<br>
+    Email: <a href="mailto:adm@conectumhub.com">adm@conectumhub.com</a><br>
+    Sitio web: <a href="https://conectumhub.com">conectumhub.com</a>
+  </div>
+</main>
+
+<footer>
+  © 2026 CONECTUM · conectumhub.com ·
+  <a href="index.html">Inicio</a> ·
+  <a href="terminos.html">Términos y Condiciones</a>
+</footer>
+
+</body>
+</html>
